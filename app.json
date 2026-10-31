@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "omscs-tracker",
+    "name": "OMSCS Tracker",
     "slug": "omscs-tracker",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -8,20 +8,9 @@
     "scheme": "omscstracker",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
-    },
-    "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
-      },
-      "predictiveBackGestureEnabled": false
-    },
-    "web": {
-      "output": "server",
-      "favicon": "./assets/images/favicon.png"
+      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "com.natalieolivo.omscstracker",
+      "supportsTablet": false
     },
     "plugins": [
       "expo-router",
@@ -32,11 +21,15 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
-      ]
+      ],
+      "expo-sqlite"
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "platforms": [
+      "ios"
+    ]
   }
 }
